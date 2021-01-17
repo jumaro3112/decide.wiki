@@ -301,9 +301,11 @@ Al igual que se hizo con todas y cada unas de las herramientas anteriores citada
 
 Como ya hemos dicho anteriormente en la sección dedicada a la herramienta Travis, al realizar una build en dicha herramienta se realiza un análisis del código fuente sobre la rama a la que ha sido subido el código con la herramienta Codacy.
 
-Tras realizar la configuración de la herramienta y probar que su funcionamiento era el correcto, se establecieron una serie de normas para que se considerara válida la build y se cumpla con unos determinados criterios de calidad.
-
-**“METER LOS CRITERIOS QUE SE ESTABLEZCAN”**
+Tras realizar la configuración de la herramienta y probar que su funcionamiento era el correcto, se establecieron una serie de normas para que se considerara válida la build y se cumpla con unos determinados criterios de calidad:
+- No ser inferior las issues al 60%.
+- No ser complexity superior al 10%.
+- No ser duplication superior al 15%.
+- No ser coverage inferior al 60%.
 
 De igual manera que se ha realizado con la herramienta de travis, si tras realizar una subida ésta no cumple con los criterios que el equipo había determinado, habría que corregir los aspectos que estuviesen causando problemas y volver a realizar una subida para ver si ya se cumple con los requisitos establecidos.
 
