@@ -156,6 +156,6 @@
 
 **Temas acordados durante la reunión**
 
-\-    Se comunicó al grupo la INC-001 y se acordó concertar una tutoría con el profesor para tratarla.
+\-    Se comunicó al grupo la INC-001 y se acordó intentar solucionarlo y como último recurso pedir una turoría al profesor.
 
 \-    Se comunicó al grupo la INC-002 y se aprobó la solución propuesta y ejecutada por el miembro Ismael Melgar.
