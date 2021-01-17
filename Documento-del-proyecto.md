@@ -37,19 +37,20 @@ A continuación, vamos a mostrar los diferentes incrementos realizados por el eq
 
 - **Mostrar los resultados de la votación**
 
-![Texto  Descripción generada automáticamente](file:////Users/ismaelmelgar/Library/Group%20Containers/UBF8T346G9.Office/TemporaryItems/msohtmlclip/clip_image001.png)
+![Funcionalidad 1](file:doc/imgsWiki/descrp_1.png)
+
 
 Con el código anterior lo que hacemos es compartir los resultados de una votación que previamente haya sido creada mediante un gráfico.
 
 - **Generar QR con los resultados**
 
-![Texto  Descripción generada automáticamente](file:////Users/ismaelmelgar/Library/Group%20Containers/UBF8T346G9.Office/TemporaryItems/msohtmlclip/clip_image002.jpg)
+![Funcionalidad 4](file:doc/imgsWiki/descrp_2.png)
 
 Con este código generamos un código QR en el que mostramos los resultados de la votación.
 
 - **Compartir los resultados**
 
-![Texto  Descripción generada automáticamente](file:////Users/ismaelmelgar/Library/Group%20Containers/UBF8T346G9.Office/TemporaryItems/msohtmlclip/clip_image003.jpg)
+![Funcionalidad 3](file:doc/imgsWiki/descrp_3.png)
 
 Con el código anterior lo que conseguimos es compartir el resultado de las votaciones a través de las redes sociales de Facebook y Twitter.
 
