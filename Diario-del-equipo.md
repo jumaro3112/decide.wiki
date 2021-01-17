@@ -9,7 +9,7 @@
 
 ## **Actas de las reuniones**
 
-#### **Acta 28 octubre de 2020**
+### **Acta 28 octubre de 2020**
 
 **Asistentes:**
 
@@ -34,7 +34,7 @@
 
 
 
-#### **Acta 2 Noviembre de 2020**
+### **Acta 2 Noviembre de 2020**
 
 **Asistentes:**
 
@@ -63,7 +63,7 @@
 
 
 
-#### **Acta 17 Noviembre de 2020**
+### **Acta 17 Noviembre de 2020**
 
 **Asistentes:**
 
@@ -86,7 +86,7 @@
  
 
 
-#### **Acta 28 Diciembre de 2020**
+### **Acta 28 Diciembre de 2020**
 
 **Asistentes:**
 
@@ -111,7 +111,7 @@
  
 
 
-#### **Acta 7 Enero 2021**
+### **Acta 7 Enero 2021**
 
 **Asistentes:**
 
@@ -138,7 +138,7 @@
  
 
 
-#### **Acta 8 Enero 2021**
+### **Acta 8 Enero 2021**
 
 **Asistentes:**
 
