@@ -33,6 +33,7 @@
 
 
 
+
 #### **Acta 2 Noviembre de 2020**
 
 **Asistentes:**
@@ -61,6 +62,7 @@
 
 
 
+
 #### **Acta 17 Noviembre de 2020**
 
 **Asistentes:**
@@ -82,6 +84,7 @@
 \-    Retrospectiva para analizar las indicaciones observadas por el tutor tras la entrega del Milestone 1.
 
  
+
 
 #### **Acta 28 Diciembre de 2020**
 
@@ -106,6 +109,7 @@
 \-    Indicaciones de como tratar de hacer cada uno de los incrementos propuestos en el M1.
 
  
+
 
 #### **Acta 7 Enero 2021**
 
@@ -132,6 +136,7 @@
 \-    Tareas pendientes por desarrollar relativas a las pruebas.
 
  
+
 
 #### **Acta 8 Enero 2021**
 
