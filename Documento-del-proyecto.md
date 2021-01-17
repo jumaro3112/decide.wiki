@@ -37,20 +37,20 @@ A continuación, vamos a mostrar los diferentes incrementos realizados por el eq
 
 - **Mostrar los resultados de la votación**
 
-![Funcionalidad 1](file:doc/imgsWiki/descrp_1.png)
+![Funcionalidad 1](file:https://github.com/jumaro3112/decide/raw/master/doc/imgsWiki/descrp_1.png)
 
 
 Con el código anterior lo que hacemos es compartir los resultados de una votación que previamente haya sido creada mediante un gráfico.
 
 - **Generar QR con los resultados**
 
-![Funcionalidad 4](file:doc/imgsWiki/descrp_2.png)
+![Funcionalidad 4](file:https://github.com/jumaro3112/decide/raw/master/doc/imgsWiki/descrp_2.png)
 
 Con este código generamos un código QR en el que mostramos los resultados de la votación.
 
 - **Compartir los resultados**
 
-![Funcionalidad 3](file:doc/imgsWiki/descrp_3.png)
+![Funcionalidad 3](file:https://github.com/jumaro3112/decide/raw/master/doc/imgsWiki/descrp_3.png)
 
 Con el código anterior lo que conseguimos es compartir el resultado de las votaciones a través de las redes sociales de Facebook y Twitter.
 
