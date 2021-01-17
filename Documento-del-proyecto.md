@@ -27,7 +27,7 @@ Por último, añadir que todo el desarrollo se ha hecho con el framework proporc
 | [Melgar Fernández, Ismael](https://github.com/ismaelmelgar)  | 32    | 4       | 79   | 1    | 6      | Generación automática de código QR                 |
 | [Alcón Granado, Álvaro](https://github.com/AlvaroAg1995)     | 31    | 5       | 42   | 1    | 5      | Botones de compartir en redes sociales             |
 | [González Mancilla, José Manuel](https://github.com/josgonman) | 32    | 2       | 201  | 0    | 1      | Envío de e-mail con el resultado de los votaciones |
-| **TOTAL**                                                    | 163   | 29      | tYY  | tZZ  | tII    | Añadidos en  visualización                         |
+| **TOTAL**                                                    | 163   | 29      | 653  | 3  | 20    | Añadidos en  visualización                         |
 
 ### Descripción del sistema
 
